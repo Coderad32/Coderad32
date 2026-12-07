@@ -141,9 +141,4 @@ I invite you to connect with me or reach out regarding potential collaborations.
 
 If you need help, let me know in the comments, or find me on X at `@coderad32`.
 
-## PRoblems on the site
-
-  [![Deploy static content to Pages](https://github.com/Coderad32/Coderad32/actions/workflows/static.yml/badge.svg)](https://github.com/Coderad32/Coderad32/actions/workflows/static.yml) PR Question ? How to fix this ?
-
-
 Thanks for reading my profile!
