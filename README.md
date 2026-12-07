@@ -5,6 +5,58 @@
 > vs. what I am building here on GitHub.
 > If you need anything related to my work here, please feel free to reach out `@coderad32` for a fast reply.
 
+<div align="center">
+
+# Cody Bunnell (`#Coderad32`)
+
+**Builder · Agritech Founder · Systems & Full-Stack Developer**
+
+*Grow, Thrive. Innovate;*
+
+[![Mars Preserve](https://img.shields.io/badge/Mars_Preserve-Co--Op_2027-2ea44f?style=for-the-badge&logo=leaflet&logoColor=white)](https://github.com/Coderad32)
+[![Focus](https://img.shields.io/badge/Focus-Agritech_%26_Systems-ff6b00?style=for-the-badge)](https://github.com/Coderad32)
+[![GitHub](https://img.shields.io/badge/GitHub-Coderad32-7b2cbf?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Coderad32)
+
+</div>
+
+---
+
+### About
+
+Self-employed builder and entrepreneur developing **Mars Preserve** (`Mars Preserve R&D` / `Co-Op 2027`), an agritechnology venture focused on solar-powered, closed-loop vertical hydroponic shipping containers and automated **Auto Grow Box** infrastructure. Outside of hardware and off-grid builds, I write modular systems tooling, parsers, and web applications.
+
+---
+
+### Tech Stack
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Perl-39457E?style=flat-square&logo=perl&logoColor=white" alt="Perl" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+</p>
+
+---
+
+### Featured Projects & Repositories
+
+* **[Mars Preserve Co-Op 2027](https://github.com/Coderad32/mars-preserve)** — Responsive portal and infrastructure showcase for solar-powered hydroponic container farming and the automated **Auto Grow Box**.
+* **[LogParser (`lib/LogParser`)](https://github.com/Coderad32/log-parser)** — Modular Perl log-parsing engine with strict byte, line, and recursion depth bounds, sanitizer/decoder submodules, and `Test::More` coverage.
+* **[LLM Game Compiler](https://github.com/Coderad32/llm-game-compiler)** — Specification-to-JSON Intermediate Representation (IR) pipeline with bounded error-feedback retries and an HTML5 Canvas tick loop.
+* **[`matrix_box.pl`](https://github.com/Coderad32/matrix-box)** — Framed terminal falling-character animation in Perl with UTF-8 emoji column alignment, CLI flags, and dynamic `SIGWINCH` resizing.
+
+---
+
+### Connect
+
+* **GitHub:** [@Coderad32](https://github.com/Coderad32)
+
+
+
 ```text
 My Project Portfolio: Application/DATA
 
