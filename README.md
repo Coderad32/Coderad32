@@ -18,7 +18,9 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Coderad32-7b2cbf?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Coderad32)
 
 </div>
-
+  
+  [![Deploy static content to Pages](https://github.com/Coderad32/Coderad32/actions/workflows/static.yml/badge.svg)](https://github.com/Coderad32/Coderad32/actions/workflows/static.yml)
+  
 ---
 
 ### About
@@ -37,7 +39,6 @@ Self-employed builder and entrepreneur developing **Mars Preserve** (`Mars Prese
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity" />
-  [![Deploy static content to Pages](https://github.com/Coderad32/Coderad32/actions/workflows/static.yml/badge.svg)](https://github.com/Coderad32/Coderad32/actions/workflows/static.yml)
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
