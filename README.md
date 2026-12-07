@@ -44,10 +44,10 @@ Self-employed builder and entrepreneur developing **Mars Preserve** (`Mars Prese
 
 ### Featured Projects & Repositories
 
-* **[Mars Preserve Co-Op 2027](https://github.com/Coderad32/mars-preserve)** — Responsive portal and infrastructure showcase for solar-powered hydroponic container farming and the automated **Auto Grow Box**.
-* **[LogParser (`lib/LogParser`)](https://github.com/Coderad32/log-parser)** — Modular Perl log-parsing engine with strict byte, line, and recursion depth bounds, sanitizer/decoder submodules, and `Test::More` coverage.
-* **[LLM Game Compiler](https://github.com/Coderad32/llm-game-compiler)** — Specification-to-JSON Intermediate Representation (IR) pipeline with bounded error-feedback retries and an HTML5 Canvas tick loop.
-* **[`matrix_box.pl`](https://github.com/Coderad32/matrix-box)** — Framed terminal falling-character animation in Perl with UTF-8 emoji column alignment, CLI flags, and dynamic `SIGWINCH` resizing.
+* **[Mars Preserve Co-Op 2027](#https://github.com/Coderad32/mars-preserve)** — Responsive portal and infrastructure showcase for solar-powered hydroponic container farming and the automated **Auto Grow Box**.
+* **[LogParser (`lib/LogParser`)](#https://github.com/Coderad32/log-parser)** — Modular Perl log-parsing engine with strict byte, line, and recursion depth bounds, sanitizer/decoder submodules, and `Test::More` coverage.
+* **[LLM Game Compiler](#https://github.com/Coderad32/llm-game-compiler)** — Specification-to-JSON Intermediate Representation (IR) pipeline with bounded error-feedback retries and an HTML5 Canvas tick loop.
+* **[`matrix_box.pl`](#https://github.com/Coderad32/matrix-box)** — Framed terminal falling-character animation in Perl with UTF-8 emoji column alignment, CLI flags, and dynamic `SIGWINCH` resizing.
 
 ---
 
